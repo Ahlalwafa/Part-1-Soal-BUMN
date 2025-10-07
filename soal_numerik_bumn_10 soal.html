@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Soal Numerik BUMN - 10 Soal</title>
+  <style>
+    :root{--bg:#f6f8fb;--card:#ffffff;--accent:#0f62fe;--muted:#6b7280}
+    body{font-family:Inter,ui-sans-serif,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial; background:var(--bg); margin:0; padding:32px; color:#111}
+    .container{max-width:900px;margin:0 auto}
+    header{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+    h1{font-size:20px;margin:0}
+    p.lead{margin:0;color:var(--muted)}
+    .card{background:var(--card);border-radius:12px;padding:20px;box-shadow:0 6px 20px rgba(16,24,40,0.06);margin-top:18px}
+    ol{padding-left:18px}
+    .q{margin-bottom:14px}
+    .input-row{display:flex;gap:8px;align-items:center;margin-top:8px}
+    input[type="number"], input[type="text"]{padding:8px 10px;border:1px solid #e6e9ef;border-radius:8px;width:160px}
+    button{background:var(--accent);color:#fff;padding:10px 14px;border-radius:10px;border:0;cursor:pointer}
+    .actions{display:flex;gap:10px;margin-top:16px}
+    .result{margin-top:14px;padding:12px;border-radius:8px}
+    .correct{background:#e6ffef;color:#064e3b}
+    .wrong{background:#fff0f0;color:#7f1d1d}
+    footer{margin-top:20px;color:var(--muted);font-size:13px}
+    .hint{font-size:13px;color:var(--muted);margin-top:6px}
+    .explain{margin:6px 0 12px 18px;font-size:14px;color:#374151;display:none}
+    details{margin-top:12px}
+    summary{cursor:pointer}
+    @media(max-width:520px){input[type="number"],input[type="text"]{width:100%}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>Latihan Soal Numerik - Pendaftaran BUMN (10 Soal) by tiktok waff_u</h1>
+        <p class="lead">Isi jawaban pada kotak lalu tekan <strong>Periksa Jawaban</strong>.</p>
+      </div>
+    </header>
+
+    <div class="card">
+      <form id="quiz">
+        <ol>
+          <li class="q">
+            Jika 5x + 3 = 28, maka nilai x adalah ____.
+            <div class="input-row"><input type="number" step="any" name="q1" required></div>
+            <div class="explain" id="e1">Penyelesaian: 5x + 3 = 28 → 5x = 25 → x = 5.</div>
+          </li>
+
+          <li class="q">
+            Seorang pekerja menyelesaikan pekerjaan dalam 12 hari. Jika dua pekerja dengan kecepatan yang sama bekerja bersama, berapa hari yang dibutuhkan? ____
+            <div class="input-row"><input type="number" step="any" name="q2" required></div>
+            <div class="explain" id="e2">Penyelesaian: 1 pekerja = 12 hari → 2 pekerja = 12/2 = 6 hari.</div>
+          </li>
+
+          <li class="q">
+            30% dari suatu jumlah adalah 90. Berapakah 100% jumlah tersebut? ____
+            <div class="input-row"><input type="number" step="any" name="q3" required></div>
+            <div class="explain" id="e3">Penyelesaian: 30% = 90 → 100% = 90 / 0.3 = 300.</div>
+          </li>
+
+          <li class="q">
+            Jika rasio A : B = 3 : 5 dan A + B = 64, maka nilai B adalah ____.
+            <div class="input-row"><input type="number" step="any" name="q4" required></div>
+            <div class="explain" id="e4">Penyelesaian: A = 3k, B = 5k, total = 8k = 64 → k=8 → B=40.</div>
+          </li>
+
+          <li class="q">
+            Urutan bilangan: 2, 5, 10, 17, ... pola bertambah sesuai n.
+            Berapa suku ke-5? ____
+            <div class="input-row"><input type="number" step="any" name="q5" required></div>
+            <div class="explain" id="e5">Pola beda: +3, +5, +7, ... → suku ke-5 = 17 + 9 = 26.</div>
+          </li>
+
+          <li class="q">
+            Jarak antara A dan B adalah 150 km. Jika mobil melaju 60 km/jam, berapa jam untuk sampai? ____
+            <div class="input-row"><input type="number" step="any" name="q6" required></div>
+            <div class="explain" id="e6">Penyelesaian: Waktu = jarak / kecepatan = 150/60 = 2,5 jam.</div>
+          </li>
+
+          <li class="q">
+            Sebuah bank memberi bunga sederhana 6% per tahun. Jika modal Rp 5.000.000 selama 2 tahun, berapa bunga yang diterima? (Rupiah) ____
+            <div class="input-row"><input type="number" step="any" name="q7" required></div>
+            <div class="explain" id="e7">Penyelesaian: Bunga = M × i × t = 5.000.000 × 6% × 2 = 600.000.</div>
+          </li>
+
+          <li class="q">
+            Dari 8 soal pilihan ganda, setiap soal bernilai 2 poin. Jika seorang peserta benar 6 soal dan salah 2 soal (nilai salah = 0), berapakah total nilainya? ____
+            <div class="input-row"><input type="number" step="any" name="q8" required></div>
+            <div class="explain" id="e8">Penyelesaian: 6 × 2 = 12 poin.</div>
+          </li>
+
+          <li class="q">
+            Jika x : 4 = 15 : 6, maka x = ____.
+            <div class="input-row"><input type="number" step="any" name="q9" required></div>
+            <div class="explain" id="e9">Penyelesaian: x/4 = 15/6 → x = 4×(15/6)=10.</div>
+          </li>
+
+          <li class="q">
+            Rata-rata dari 5 angka adalah 18. Jika salah satu angka diganti dari 20 menjadi 26, berapakah rata-rata baru? ____
+            <div class="input-row"><input type="number" step="any" name="q10" required></div>
+            <div class="explain" id="e10">Penyelesaian: Total awal = 5×18=90. Tambah 6 → total = 96. Rata-rata baru = 96/5=19,2.</div>
+          </li>
+        </ol>
+
+        <div class="actions">
+          <button type="button" id="checkBtn">Periksa Jawaban</button>
+          <button type="button" id="resetBtn">Reset</button>
+          <div class="hint">Petunjuk: Masukkan angka saja (tanpa satuan). Jawaban dapat berupa bilangan bulat atau desimal.</div>
+        </div>
+      </form>
+
+      <div id="feedback" class="result" style="display:none"></div>
+
+    </div>
+
+    <footer>
+      &copy; Latihan Soal - dibuat untuk persiapan daftar BUMN. Edit soal sesuai kebutuhan.
+    </footer>
+  </div>
+
+  <script>
+    const answers = [5,6,300,40,26,2.5,600000,12,10,19.2];
+    const checkBtn = document.getElementById('checkBtn');
+    const resetBtn = document.getElementById('resetBtn');
+    const feedback = document.getElementById('feedback');
+    const form = document.getElementById('quiz');
+
+    checkBtn.addEventListener('click', ()=>{
+      const formData = new FormData(form);
+      let score = 0; let total = answers.length; let details = '';
+      for(let i=0;i<answers.length;i++){
+        const q = 'q'+(i+1);
+        let val = formData.get(q);
+        if(val === null || val === ''){
+          details += `<div class="wrong">Soal ${i+1}: belum diisi</div>`;
+          continue;
+        }
+        let user = parseFloat(val);
+        let correct = answers[i];
+        if(Math.abs(user - correct) <= 0.01* Math.max(1, Math.abs(correct))) {
+          score++; details += `<div class="correct">Soal ${i+1}: benar ✔</div>`;
+          document.getElementById('e'+(i+1)).style.display='block';
+        } else {
+          details += `<div class="wrong">Soal ${i+1}: salah ✘ (jawabanmu: ${user}; kunci: ${correct})</div>`;
+          document.getElementById('e'+(i+1)).style.display='block';
+        }
+      }
+      feedback.style.display = 'block';
+      feedback.innerHTML = `<strong>Skor: ${score} / ${total}</strong><div style="margin-top:8px">${details}</div>`;
+      feedback.className = score===total? 'result correct' : 'result wrong';
+      feedback.scrollIntoView({behavior:'smooth'});
+    });
+
+    resetBtn.addEventListener('click', ()=>{
+      form.reset(); feedback.style.display='none';
+      for(let i=1;i<=answers.length;i++){
+        document.getElementById('e'+i).style.display='none';
+      }
+    });
+  </script>
+</body>
+</html>
